@@ -19,7 +19,9 @@
   pointer-events: none;
   z-index: 20;
 }
-.sm-scope .staggered-menu-header > * {
+/* Only the toggle catches taps; the logo too, but only while the menu is open. */
+.sm-scope .sm-toggle,
+.sm-scope .staggered-menu-wrapper[data-open] .sm-logo {
   pointer-events: auto;
 }
 .sm-scope .sm-logo {

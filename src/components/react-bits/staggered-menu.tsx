@@ -400,7 +400,8 @@ export const StaggeredMenu: React.FC<StaggeredMenuProps> = ({
 
   return (
     <div
-      className={`sm-scope z-40 ${isFixed ? 'fixed top-0 left-0 h-screen w-screen overflow-hidden' : 'h-full w-full'}`}
+      // The root covers the viewport: it must let taps through, or nothing under it is clickable.
+      className={`sm-scope pointer-events-none z-40 ${isFixed ? 'fixed top-0 left-0 h-screen w-screen overflow-hidden' : 'h-full w-full'}`}
     >
       <div
         className={
@@ -436,7 +437,7 @@ export const StaggeredMenu: React.FC<StaggeredMenuProps> = ({
           className="staggered-menu-header pointer-events-none absolute top-0 left-0 z-20 flex w-full items-center justify-between bg-transparent p-[2em]"
           aria-label="Main navigation header"
         >
-          <div className="sm-logo pointer-events-auto flex items-center select-none" aria-hidden={!open}>
+          <div className="sm-logo flex items-center select-none" aria-hidden={!open}>
             {logo}
           </div>
 
