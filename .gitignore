@@ -30,3 +30,10 @@ dist-ssr
 
 # Cloudflare Pages local secrets
 .dev.vars
+
+# Local tool state (personal settings and working files, not part of the site)
+.claude/settings.local.json
+.claude/skills/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/review/

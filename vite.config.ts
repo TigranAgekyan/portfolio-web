@@ -18,5 +18,14 @@ export default defineConfig({
   resolve: {
     alias: { '@': path.resolve(import.meta.dirname, './src') },
   },
+  // Two pages: the site, and 404.html (Cloudflare Pages serves it, with a 404 status, for unknown paths).
+  build: {
+    rolldownOptions: {
+      input: {
+        main: path.resolve(import.meta.dirname, 'index.html'),
+        notFound: path.resolve(import.meta.dirname, '404.html'),
+      },
+    },
+  },
   preview: { headers: securityHeaders },
 })
