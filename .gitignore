@@ -23,10 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 
-.claude/settings.local.json
-.claude/settings.local.json
+# secrets
+.env
+.env.local
+.env.*.local
 
-# Cloudflare Pages local secrets (RESEND_API_KEY)
+# Cloudflare Pages local secrets
 .dev.vars
-
-.wrangler/

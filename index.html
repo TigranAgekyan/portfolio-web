@@ -1,36 +1,40 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- Two neutral tiles (they suit any accent). Each contrasts with the browser's own theme;
+         browsers that ignore media queries on icons use the dark one, the site's own look. -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon-light.svg" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Tigran Agekyan — Frontend Developer</title>
+    <meta name="theme-color" content="#070707" />
+    <title>Tigran Agekyan · Frontend developer who speaks network</title>
 
-    <!-- Search: the summary shown under the title in results, and the one
-         address Google should treat as the site (the bare domain; www redirects to it) -->
+    <!-- Search: the snippet under the title, and the one address to index (www redirects here). -->
     <meta
       name="description"
-      content="Tigran Agekyan, frontend developer in Tel Aviv. I build web apps, and the servers they run on. Available from February 2027."
+      content="Tigran Agekyan, frontend developer in Tel Aviv. React and TypeScript interfaces with scroll-driven motion, on infrastructure I run myself. Available from February 2027."
     />
     <link rel="canonical" href="https://tigranagekyan.com/" />
 
-    <!-- Link previews (LinkedIn, WhatsApp, Slack, X…): 1200×630 card in public/img/og.jpg -->
+    <!-- Link previews (LinkedIn, WhatsApp, Slack, X…): 1200×630 card in public/img/og.jpg. -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://tigranagekyan.com/" />
     <meta property="og:site_name" content="Tigran Agekyan" />
-    <meta property="og:title" content="Tigran Agekyan — Frontend Developer" />
+    <meta property="og:title" content="Tigran Agekyan · Frontend developer who speaks network" />
     <meta
       property="og:description"
-      content="I build web apps, and the servers they run on. Frontend developer in Tel Aviv, available from February 2027."
+      content="React and TypeScript interfaces with scroll-driven motion, on infrastructure I run myself. Tel Aviv, available from February 2027."
     />
     <meta property="og:image" content="https://tigranagekyan.com/img/og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Tigran Agekyan, Frontend Developer, Tel Aviv" />
+    <meta property="og:image:alt" content="Tigran Agekyan: frontend developer who speaks network" />
     <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- Structured data: tells search engines this site belongs to the person
-         Tigran Agekyan, and links it to the GitHub and LinkedIn profiles -->
+    <!-- Structured data: this site belongs to the person Tigran Agekyan, with his profiles.
+         A data block, not a script: the CSP doesn't apply to it and it never runs. -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -44,25 +48,6 @@
         "sameAs": ["https://github.com/TigranAgekyan", "https://www.linkedin.com/in/tigran-agekyan"]
       }
     </script>
-
-    <!-- Apply a saved light theme before the first paint, so there's no flash
-         of the dark theme on load (see src/lib/theme.ts) -->
-    <script>
-      try {
-        if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'
-      } catch {}
-    </script>
-
-    <!-- Web fonts from the Stitch design:
-         - Bricolage Grotesque: name, section headings, project titles
-         - IBM Plex Sans: all body copy
-         - IBM Plex Mono: dates, tags, tech stacks, placeholder labels -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap"
-      rel="stylesheet"
-    />
   </head>
   <body>
     <div id="root"></div>

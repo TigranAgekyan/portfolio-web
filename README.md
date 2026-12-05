@@ -1,32 +1,40 @@
-# React + TypeScript + Vite
+# tigranagekyan.com
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Portfolio of Tigran Agekyan: a single-page, scroll-driven site in two inks (black and one glowing accent the visitor can retune).
 
-Currently, two official plugins are available:
+**Stack:** React 19 · TypeScript · Vite · Tailwind CSS 4 · GSAP ScrollTrigger · Lenis · Base UI · React Bits components · Cloudflare Pages (+ one Pages Function).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Scripts
 
-## React Compiler
+| Command                | What it does                                                  |
+| ---------------------- | ------------------------------------------------------------- |
+| `npm run dev`          | Dev server at http://localhost:5173                           |
+| `npm run build`        | Type-check and build to `dist/` (also writes `dist/_headers`) |
+| `npm run preview`      | Serve the build locally, with the production security headers |
+| `npm run lint`         | oxlint                                                        |
+| `npm run format`       | Prettier (Tailwind classes sorted)                            |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Where things live
 
-## Expanding the Oxlint configuration
+- `src/lib/content.ts` holds all copy: projects, about, capabilities, process steps. Edit text here, not in components.
+- `src/components/sections/` has one file per act of the page, in page order (see `src/App.tsx`).
+- `src/components/react-bits/` holds components installed from React Bits; restyled, otherwise left close to upstream.
+- `src/lib/accent.ts` is the accent-colour store (the Signal wheel and the phone menu button).
+- `security-headers.ts` is the single source for the CSP and other response headers (production and preview).
+- `functions/api/homelab.ts` is the Pages Function behind the live Homelab monitor.
+- `DESIGN.md` documents the design system.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+## Homelab monitor
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+`/api/homelab` reads the home server's status from Beszel with a read-only user. Set these in Cloudflare Pages → Settings → Variables and Secrets (locally, in `.dev.vars`, which is git-ignored):
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+- `BESZEL_URL`: the hub's public address
+- `BESZEL_EMAIL`: a Beszel user with the `readonly` role
+- `BESZEL_PASSWORD`: that user's password (as a secret)
+- `BESZEL_SYSTEM`: the server's name in Beszel
+
+Under `npm run dev` there is no function, so the monitor shows "Stats unavailable".
+
+## React Bits
+
+Licensed components install with `npx shadcn@latest add @reactbits-starter/<name>`. The license key lives in `.env.local` (git-ignored); never commit it.

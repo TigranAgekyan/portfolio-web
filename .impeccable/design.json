@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T04:41:53.631529Z",
+  "title": "Design System: Your Name \u2014 Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "#070707",
+          "#111111",
+          "#1c1c1c",
+          "#2b2a28",
+          "#4a4844",
+          "#7a7670",
+          "#b5b0a8",
+          "#e6e1d9"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "tonalRamp": [
+          "#070707",
+          "#111111",
+          "#1c1c1c",
+          "#2b2a28",
+          "#4a4844",
+          "#7a7670",
+          "#b5b0a8",
+          "#e6e1d9"
+        ]
+      },
+      "deep": {
+        "role": "neutral",
+        "displayName": "Deep",
+        "tonalRamp": [
+          "#140b03",
+          "#24140a",
+          "#3a2210",
+          "#5a3517",
+          "#8a5420",
+          "#c0762a",
+          "#e8a868",
+          "#f6dcc0"
+        ]
+      },
+      "bone": {
+        "role": "neutral",
+        "displayName": "Bone",
+        "tonalRamp": [
+          "#1f1d1a",
+          "#3a3733",
+          "#5c5852",
+          "#86817a",
+          "#ada79f",
+          "#cfc9c0",
+          "#e6e1d9",
+          "#f1ede6"
+        ]
+      },
+      "amber": {
+        "role": "primary",
+        "displayName": "Signal Amber",
+        "tonalRamp": [
+          "#2a1204",
+          "#4d2307",
+          "#7a380b",
+          "#ad5210",
+          "#e07318",
+          "#ff8a1f",
+          "#ffb15e",
+          "#ffe0bd"
+        ]
+      },
+      "amber-hot": {
+        "role": "primary",
+        "displayName": "Amber Hot",
+        "tonalRamp": [
+          "#2a1204",
+          "#4d2307",
+          "#7a380b",
+          "#ad5210",
+          "#e07318",
+          "#ff8a1f",
+          "#ffb15e",
+          "#ffe0bd"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Slab",
+        "purpose": "Hero name, act titles, project and capability titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Summaries and descriptions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Meta, nav, call-outs, buttons."
+      }
+    },
+    "shadows": [
+      {
+        "name": "glow",
+        "value": "0 0 0.35em rgb(255 138 31 / 0.55), 0 0 1.2em rgb(255 138 31 / 0.25)",
+        "purpose": "Text glow on hot words."
+      },
+      {
+        "name": "glow-edge",
+        "value": "0 0 0 1px #ff8a1f, 0 0 24px rgb(255 138 31 / 0.35)",
+        "purpose": "Glowing amber edge on active boxes."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Reveals and entrances."
+      },
+      {
+        "name": "ease-out-quart",
+        "value": "cubic-bezier(0.25, 1, 0.5, 1)",
+        "purpose": "Hover and press transitions."
+      },
+      {
+        "name": "lenis-lerp",
+        "value": "0.09",
+        "purpose": "Smooth scroll damping."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md / cinema",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Amber action with glow; the email CTA and Visit live site.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Visit live site \u2192</a>",
+      "css": ".ds-btn-primary{display:inline-flex;gap:8px;align-items:center;background:var(--amber,#ff8a1f);color:var(--ink,#070707);padding:14px 20px;font-family:'Geist Mono Variable',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;box-shadow:0 0 24px rgb(255 138 31/.45);transition:background-color .2s,box-shadow .2s}.ds-btn-primary:hover{background:#f1ede6;box-shadow:none}.ds-btn-primary:focus-visible{outline:2px solid #f1ede6;outline-offset:3px}.ds-btn-primary:active{transform:scale(.98)}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Bone 'Open file' action.",
+      "html": "<button class=\"ds-btn-secondary\">Open file \u2192</button>",
+      "css": ".ds-btn-secondary{background:#f1ede6;color:#070707;border:0;padding:14px 20px;font-family:'Geist Mono Variable',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;transition:background-color .2s,transform .2s}.ds-btn-secondary:hover{background:#ff8a1f}.ds-btn-secondary:focus-visible{outline:2px solid #ff8a1f;outline-offset:3px}.ds-btn-secondary:active{transform:scale(.97)}"
+    },
+    {
+      "name": "Glossary Term",
+      "kind": "custom",
+      "refersTo": "glossary-term",
+      "description": "Dictionary-style nav card.",
+      "html": "<a class=\"ds-term\" href=\"#\"><span class=\"ds-term-k\">Latency</span><span class=\"ds-term-d\">n. The pause between a click and a reaction. Mine are short.</span><span class=\"ds-term-c\">\u2192 Selected work</span></a>",
+      "css": ".ds-term{display:grid;gap:8px;width:272px;padding:12px 14px;border:1px solid rgb(255 138 31/.6);background:#070707;color:#f1ede6;text-decoration:none;transition:border-color .2s}.ds-term:hover{border-color:#ff8a1f}.ds-term:focus-visible{outline:2px solid #ff8a1f;outline-offset:3px}.ds-term-k,.ds-term-c{font-family:'Geist Mono Variable',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ff8a1f}.ds-term-d{font-size:13px;line-height:1.5;color:rgb(241 237 230/.8)}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Fixed header with glossary words.",
+      "html": "<nav class=\"ds-nav\"><span>Your Name \u2014 Studio</span><span class=\"ds-nav-links\"><a href=\"#\">Latency</a><a href=\"#\">Protocol</a><a class=\"ds-nav-cta\" href=\"#\">Handshake</a></span></nav>",
+      "css": ".ds-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 48px;background:#070707;color:#f1ede6;font-family:'Geist Mono Variable',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase}.ds-nav-links{display:flex;gap:32px;align-items:center}.ds-nav a{color:rgb(241 237 230/.8);text-decoration:none}.ds-nav a:hover{color:#ff8a1f}.ds-nav .ds-nav-cta{background:#ff8a1f;color:#070707;padding:10px 12px}.ds-nav .ds-nav-cta:hover{background:#f1ede6;color:#070707}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Duotone Transmission",
+    "overview": "A tech-utopian print spread pushed through a network cable. Two inks only: near-black and a glowing signal amber, with bone-white type riding on top. Every act of the page is a frame of a transmission: a slab headline tilted on one shared -8\u00b0 axis, an amber flood that wipes the screen along that axis, and spec-sheet call-outs annotating the work like a network diagram.\n\nMotion is the medium. Scroll drives the story (pinned acts, scrubbed reveals, horizontal travel through the work), and reduced-motion visitors get a complete static page with the same hierarchy.",
+    "keyCharacteristics": [
+      "Two inks, no third colour. Amber is the signal; everything else is ink or bone.",
+      "One axis: every tilted element sits at -8\u00b0.",
+      "Extended black display slabs against small mono labels; nothing in between competes.",
+      "Square corners everywhere. Glow, not shadow.",
+      "Network topology (seeded node graphs) as the only illustration language."
+    ],
+    "rules": [
+      {
+        "name": "The Two Inks Rule",
+        "body": "A screen is either ink with amber accents or amber with ink type. Never introduce a third hue, a gradient between them, or gradient text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Focus Flip Rule",
+        "body": "Focus rings are amber on ink and ink on amber ([data-ink=\"amber\"], amber header); the black footer strip inside the amber close reverts to amber.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Slab shouts, mono annotates. No mid-weight headings, no kicker or eyebrow labels above slabs.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Angle Rule",
+        "body": "One off-grid element per act, always at -8\u00b0.",
+        "section": "layout"
+      }
+    ],
+    "dos": [
+      "**Do** keep amber as the only colour and let it glow.",
+      "**Do** tilt exactly one element per act, at -8\u00b0.",
+      "**Do** give every pinned act a static stacked fallback under reduced motion.",
+      "**Do** label placeholder content as placeholder."
+    ],
+    "donts": [
+      "**Don't** add kicker or eyebrow labels above headings.",
+      "**Don't** round corners or add drop shadows.",
+      "**Don't** use gradient text or a third accent hue.",
+      "**Don't** invent client names, metrics, or testimonials."
+    ]
+  }
+}

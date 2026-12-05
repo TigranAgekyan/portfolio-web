@@ -1,0 +1,6 @@
+dist
+public
+package-lock.json
+.impeccable
+.playwright-mcp
+*.md

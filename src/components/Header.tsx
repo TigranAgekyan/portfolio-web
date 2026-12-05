@@ -1,100 +1,93 @@
-import { useState } from 'react'
-import { getTheme, switchTheme, type Theme } from '@/lib/theme'
-import { CloseIcon, MenuIcon, MoonIcon, SunIcon } from './icons'
+import { lazy, Suspense, useRef, useState } from 'react'
+import { glossary, site } from '@/lib/content'
+import { ScrollTrigger, useGSAP } from '@/lib/gsap'
+import { cn } from '@/lib/utils'
+import { useMediaQuery } from '@/lib/useMediaQuery'
 
-// Section links shown in the top navigation bar (and in the mobile menu).
-const navLinks = [
-  { label: 'Work', href: '#work' },
-  { label: 'About', href: '#about' },
-  { label: 'Experience', href: '#experience' },
-  { label: 'Contact', href: '#contact' },
-]
+// Phones only, and Text Morph brings three.js: keep it out of the main bundle.
+const MobileMenu = lazy(() => import('@/components/MobileMenu').then((m) => ({ default: m.MobileMenu })))
 
-// Top bar, fixed to the top of the screen: 56px tall, semi-transparent
-// charcoal with a background blur, and a hairline rule along the bottom.
-export default function Header() {
-  // Whether the mobile dropdown menu (below 640px) is open.
-  const [menuOpen, setMenuOpen] = useState(false)
-  // Current color theme. Starts from whatever index.html applied on load
-  const [theme, setTheme] = useState<Theme>(getTheme)
-  const nextTheme = theme === 'dark' ? 'light' : 'dark'
+/**
+ * Fixed masthead. The nav is the glossary itself. Over amber sections the masthead
+ * swaps inks (ink on amber) so it never reads as bone-on-orange.
+ */
+export function Header() {
+  const ref = useRef<HTMLElement>(null)
+  const [amber, setAmber] = useState(false)
+  const phone = useMediaQuery('(max-width: 767px)')
+
+  useGSAP(() => {
+    // Get out of the way while reading down; come back the moment the visitor scrolls up.
+    ScrollTrigger.create({
+      start: 0,
+      end: 'max',
+      onUpdate: (self) => {
+        const hide = self.direction === 1 && self.scroll() > 240
+        ref.current?.classList.toggle('-translate-y-full', hide)
+      },
+    })
+    const sections = document.querySelectorAll<HTMLElement>('[data-ink="amber"]')
+    sections.forEach((el) => {
+      ScrollTrigger.create({
+        trigger: el,
+        start: 'top 36px',
+        end: 'bottom 36px',
+        // Created before the pinned sections below it: refresh last so pin spacing is counted.
+        refreshPriority: -10,
+        onToggle: (self) => setAmber(self.isActive),
+      })
+    })
+  })
 
   return (
-    // While the mobile menu is open the bar turns fully opaque, so page text
-    // doesn't show through behind the menu links
-    <header
-      className={`fixed top-0 right-0 left-0 z-50 border-b border-line backdrop-blur-md ${menuOpen ? 'bg-canvas' : 'bg-canvas/85'}`}
-    >
-      {/* Inner row: same 1020px column as the page, name on the left, links on the right */}
-      <div className="mx-auto flex h-14 max-w-[1020px] items-center justify-between px-6">
-        {/* Name / logo: links back to the top of the page, turns amber on hover */}
+    <>
+      <header
+        ref={ref}
+        data-amber={amber ? '' : undefined}
+        className={cn(
+          'fixed inset-x-0 top-0 z-40 flex items-center justify-between px-5 pt-5 pb-8 transition-[color,background-color,translate] duration-300 ease-(--ease-out-quart) md:px-12 md:pt-7 md:pb-10',
+          amber
+            ? 'bg-transparent text-ink'
+            : 'bg-[linear-gradient(to_bottom,rgb(7_7_7/0.92)_30%,transparent)] text-bone',
+        )}
+      >
         <a
-          href="#"
-          onClick={() => setMenuOpen(false)}
-          className="font-display text-[17px] font-semibold tracking-tight text-ink transition-colors hover:text-accent"
+          href="#top"
+          className={cn('label font-medium', amber ? 'hover:underline' : 'hover:text-amber')}
+          aria-label={`${site.name}, back to top`}
         >
-          Tigran Agekyan
+          {site.name}
         </a>
-
-        {/* Right-hand group: nav links + theme control */}
-        <div className="flex items-center gap-7">
-          {/* Section navigation (640px and up): grey links that turn white on hover.
-              On phones these move into the dropdown menu below. */}
-          <nav className="hidden items-center gap-6 text-[14px] text-muted sm:flex">
-            {navLinks.map((link) => (
-              <a key={link.href} href={link.href} className="transition-colors hover:text-ink">
-                {link.label}
+        <nav aria-label="Glossary" className="hidden items-center gap-8 md:flex">
+          {glossary.map((g) => {
+            const hot = g.term === 'Handshake'
+            return (
+              <a
+                key={g.term}
+                href={g.href}
+                className={cn(
+                  'label transition-colors duration-200',
+                  hot
+                    ? amber
+                      ? 'bg-ink px-3 py-2.5 text-amber'
+                      : 'bg-amber px-3 py-2.5 text-ink hover:bg-bone'
+                    : amber
+                      ? 'hover:underline'
+                      : 'text-bone/70 hover:text-bone',
+                )}
+              >
+                {g.term}
               </a>
-            ))}
-          </nav>
-
-          {/* Theme toggle (+ menu button on phones), set off by a vertical
-              hairline on the left */}
-          <div className="flex items-center gap-3 border-l border-line pl-4 font-mono text-[13px] text-muted">
-            {/* Light/dark theme toggle. Shows the theme it switches to (sun in
-                dark, moon in light); the new theme opens in a circle from here */}
-            <button
-              type="button"
-              aria-label={`Switch to ${nextTheme} theme`}
-              title={`Switch to ${nextTheme} theme`}
-              onClick={(e) => switchTheme(nextTheme, e.currentTarget, setTheme)}
-              className="flex items-center text-muted transition-colors hover:text-ink"
-            >
-              {theme === 'dark' ? <SunIcon className="h-[17px] w-[17px]" /> : <MoonIcon className="h-[17px] w-[17px]" />}
-            </button>
-            {/* Hamburger / close button. Phones only (hidden from 640px up);
-                -mr-2 + p-2 enlarge the tap area without shifting the icon */}
-            <button
-              type="button"
-              aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-              aria-expanded={menuOpen}
-              aria-controls="mobile-menu"
-              onClick={() => setMenuOpen((open) => !open)}
-              className="-mr-2 flex items-center p-2 text-muted transition-colors hover:text-ink sm:hidden"
-            >
-              {menuOpen ? <CloseIcon className="h-5 w-5" /> : <MenuIcon className="h-5 w-5" />}
-            </button>
-          </div>
-        </div>
-      </div>
-
-      {/* Mobile dropdown menu: full-width list of section links under the bar,
-          each row separated by a hairline. Only rendered while open, never from 640px up */}
-      {menuOpen && (
-        <nav id="mobile-menu" className="border-t border-line px-6 sm:hidden">
-          {navLinks.map((link) => (
-            // One menu row: large tap target (48px tall), closes the menu when tapped
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={() => setMenuOpen(false)}
-              className="flex h-12 items-center border-b border-line text-[16px] text-muted transition-colors last:border-b-0 hover:text-ink"
-            >
-              {link.label}
-            </a>
-          ))}
+            )
+          })}
         </nav>
+      </header>
+      {/* Phones get the Staggered Menu instead of the glossary nav. */}
+      {phone && (
+        <Suspense fallback={null}>
+          <MobileMenu overAmber={amber} />
+        </Suspense>
       )}
-    </header>
+    </>
   )
 }
