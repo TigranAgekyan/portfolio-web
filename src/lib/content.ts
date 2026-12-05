@@ -1,3 +1,5 @@
+import simmerShot from '@/assets/img/simmer.webp'
+import sleepObserverShot from '@/assets/img/sleepobserver.webp'
 import type { VisualImage } from '@/components/ProjectVisual'
 
 // Site content. Facts come from Tigran's own notes; nothing here is invented.
@@ -91,7 +93,7 @@ export const projects: Project[] = [
     highlight: 'Share sheet → FastAPI → Claude Haiku → PostgreSQL',
     source: 'https://github.com/TigranAgekyan/recipe-app',
     image: {
-      src: '/img/simmer.webp',
+      src: simmerShot,
       alt: 'Simmer on iPhone: the Kitchen Journal list of saved recipes',
       frame: 'phone',
     },
@@ -108,7 +110,7 @@ export const projects: Project[] = [
     infra: 'Render',
     highlight: 'ESP32 sensors · 3-branch network with ACLs and VPN',
     source: 'https://github.com/TigranAgekyan/SleepObserver-Final',
-    image: { src: '/img/sleepobserver.webp', alt: 'SleepObserver home page with a 3D smartwatch', frame: 'browser' },
+    image: { src: sleepObserverShot, alt: 'SleepObserver home page with a 3D smartwatch', frame: 'browser' },
     // TODO: live at sleepobserver.tigranagekyan.com once it's deployed.
   },
   {

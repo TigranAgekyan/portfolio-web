@@ -1,5 +1,6 @@
 import { useRef } from 'react'
 import { GlossaryTerm } from '@/components/GlossaryTerm'
+import portrait from '@/assets/img/portrait.webp'
 import { ProjectVisual } from '@/components/ProjectVisual'
 import { about, site } from '@/lib/content'
 import { gsap, MOTION, riseIn, useGSAP } from '@/lib/gsap'
@@ -59,7 +60,7 @@ export function About() {
                 seed={29}
                 kind="Portrait"
                 label={site.name}
-                image={{ src: '/img/portrait.webp', alt: `Portrait of ${site.name}`, frame: 'photo' }}
+                image={{ src: portrait, alt: `Portrait of ${site.name}`, frame: 'photo' }}
                 className="aspect-[4/5] w-full border-0"
               />
             </div>
