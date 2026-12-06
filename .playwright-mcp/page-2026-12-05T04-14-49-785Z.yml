@@ -1,0 +1,271 @@
+- generic [ref=f8e2]:
+  - link "Skip to content" [ref=f8e3] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=f8e4]:
+    - link "Your Name, back to top" [ref=f8e5] [cursor=pointer]:
+      - /url: "#top"
+      - text: Your Name — Studio
+    - navigation "Glossary" [ref=f8e6]:
+      - link "Latency" [ref=f8e7] [cursor=pointer]:
+        - /url: "#work"
+      - link "Protocol" [ref=f8e8] [cursor=pointer]:
+        - /url: "#process"
+      - link "Handshake" [ref=f8e9] [cursor=pointer]:
+        - /url: mailto:hello@yourname.dev?subject=Handshake%3A%20new%20project
+  - main [ref=f8e10]:
+    - region "Intro" [ref=f8e11]:
+      - paragraph [ref=f8e13]: Available for new projects · 2027
+      - heading "Your Name. , Web designer who speaks network." [level=1] [ref=f8e15]:
+        - generic [ref=f8e16]: Your
+        - generic [ref=f8e18]:
+          - generic [ref=f8e19]: Name.
+          - generic [ref=f8e21]:
+            - generic [ref=f8e22]:
+              - text: "N"
+              - generic: "N"
+              - generic: "N"
+            - generic [ref=f8e23]:
+              - text: a
+              - generic: a
+              - generic: a
+            - generic [ref=f8e24]:
+              - text: m
+              - generic: m
+              - generic: m
+            - generic [ref=f8e25]:
+              - text: e
+              - generic: e
+              - generic: e
+            - generic [ref=f8e26]:
+              - text: .
+              - generic: .
+              - generic: .
+        - generic [ref=f8e27]: ", Web designer who speaks network."
+      - generic [ref=f8e28]:
+        - paragraph [ref=f8e29]: Web designer who speaks network.
+        - paragraph [ref=f8e30]: Design / Front-end / Network & Security
+      - complementary "Glossary" [ref=f8e31]:
+        - link "LATENCY n. The pause between a click and a reaction. Mine are short. Selected work" [ref=f8e33] [cursor=pointer]:
+          - /url: "#work"
+          - generic "LATENCY" [ref=f8e35]: N<CI92U
+          - generic [ref=f8e36]: n. The pause between a click and a reaction. Mine are short.
+          - generic [ref=f8e37]: Selected work
+        - link "PROTOCOL n. The agreed steps two parties follow. Here is mine. Process" [ref=f8e41] [cursor=pointer]:
+          - /url: "#process"
+          - generic "PROTOCOL" [ref=f8e43]: JFYWZ_XR
+          - generic [ref=f8e44]: n. The agreed steps two parties follow. Here is mine.
+          - generic [ref=f8e45]: Process
+        - link "HANDSHAKE n. The first message that opens a connection. Send it. hello@yourname.dev" [ref=f8e49] [cursor=pointer]:
+          - /url: mailto:hello@yourname.dev?subject=Handshake%3A%20new%20project
+          - generic "HANDSHAKE" [ref=f8e51]: NGX0HED>A
+          - generic [ref=f8e52]: n. The first message that opens a connection. Send it.
+          - generic [ref=f8e53]: hello@yourname.dev
+      - link "Scroll" [ref=f8e57] [cursor=pointer]:
+        - /url: "#manifesto"
+    - region "Manifesto" [ref=f8e60]:
+      - generic [ref=f8e61]:
+        - paragraph [ref=f8e62]:
+          - generic [ref=f8e63]: Most
+          - generic [ref=f8e64]: sites
+          - generic [ref=f8e65]: look
+          - generic [ref=f8e66]: good.
+          - generic [ref=f8e67]: Few
+          - generic [ref=f8e68]: are
+          - generic [ref=f8e69]: built
+          - generic [ref=f8e70]: like
+          - generic [ref=f8e71]: infrastructure.
+          - generic [ref=f8e72]: I
+          - generic [ref=f8e73]: design
+          - generic [ref=f8e74]: pages
+          - generic [ref=f8e75]: that
+          - generic [ref=f8e76]: feel
+          - generic [ref=f8e77]: cinematic,
+          - generic [ref=f8e78]: and
+          - generic [ref=f8e79]: ship
+          - generic [ref=f8e80]: them
+          - generic [ref=f8e81]: hardened,
+          - generic [ref=f8e82]: fast,
+          - generic [ref=f8e83]: and
+          - generic [ref=f8e84]: quiet
+          - generic [ref=f8e85]: "on"
+          - generic [ref=f8e86]: the
+          - generic [ref=f8e87]: wire.
+        - link "PAYLOAD n. What actually arrives. No trackers, no bloat, nothing you did not ask for. Capabilities" [ref=f8e89] [cursor=pointer]:
+          - /url: "#capabilities"
+          - generic [ref=f8e90]: PAYLOAD
+          - generic [ref=f8e91]: n. What actually arrives. No trackers, no bloat, nothing you did not ask for.
+          - generic [ref=f8e92]: Capabilities
+    - region "The Work" [ref=f8e97]:
+      - generic [ref=f8e98]:
+        - paragraph [ref=f8e99]: Selected work · 4 files · placeholder content
+        - heading "The Work" [level=2] [ref=f8e100]
+    - region "Selected work" [ref=f8e102]:
+      - generic [ref=f8e103]:
+        - paragraph [ref=f8e104]: Latency < 100 ms · 4 files · scroll to travel →
+        - paragraph [aria-hidden] [ref=f8e105]: 01 — 04
+      - generic [ref=f8e106]:
+        - article [ref=f8e107]:
+          - generic [ref=f8e108]:
+            - button "Open Project One" [ref=f8e109]:
+              - paragraph [ref=f8e117]: ScreenshotProject One (placeholder)
+            - list [ref=f8e118]:
+              - listitem [ref=f8e119]:
+                - generic [ref=f8e122]:
+                  - generic [ref=f8e123]: Stack
+                  - generic [ref=f8e124]: React · TypeScript · GSAP · Tailwind
+              - listitem [ref=f8e125]:
+                - generic [ref=f8e128]:
+                  - generic [ref=f8e129]: Role
+                  - generic [ref=f8e130]: Art direction, design, front-end build
+              - listitem [ref=f8e131]:
+                - generic [ref=f8e134]:
+                  - generic [ref=f8e135]: Protocol
+                  - generic [ref=f8e136]: HTTP/3 · TLS 1.3 · A+ headers
+          - generic [ref=f8e137]:
+            - generic [ref=f8e138]:
+              - paragraph [ref=f8e139]: "01"
+              - heading "Project One" [level=3] [ref=f8e140]
+              - paragraph [ref=f8e141]: Fintech landing page · 2026 · placeholder
+            - button "Open file" [ref=f8e142]
+        - article [ref=f8e145]:
+          - generic [ref=f8e146]:
+            - button "Open Project Two" [ref=f8e147]:
+              - paragraph [ref=f8e155]: ScreenshotProject Two (placeholder)
+            - list [ref=f8e156]:
+              - listitem [ref=f8e157]:
+                - generic [ref=f8e160]:
+                  - generic [ref=f8e161]: Stack
+                  - generic [ref=f8e162]: React · Vite · Recharts · shadcn/ui
+              - listitem [ref=f8e163]:
+                - generic [ref=f8e166]:
+                  - generic [ref=f8e167]: Role
+                  - generic [ref=f8e168]: Product design, design system
+              - listitem [ref=f8e169]:
+                - generic [ref=f8e172]:
+                  - generic [ref=f8e173]: Protocol
+                  - generic [ref=f8e174]: WebSocket · mTLS · SSO
+          - generic [ref=f8e175]:
+            - generic [ref=f8e176]:
+              - paragraph [ref=f8e177]: "02"
+              - heading "Project Two" [level=3] [ref=f8e178]
+              - paragraph [ref=f8e179]: Security tool dashboard · 2026 · placeholder
+            - button "Open file" [ref=f8e180]
+        - article [ref=f8e183]:
+          - generic [ref=f8e184]:
+            - button "Open Project Three" [ref=f8e185]:
+              - paragraph [ref=f8e193]: ScreenshotProject Three (placeholder)
+            - list [ref=f8e194]:
+              - listitem [ref=f8e195]:
+                - generic [ref=f8e198]:
+                  - generic [ref=f8e199]: Stack
+                  - generic [ref=f8e200]: Astro · GSAP · Lenis
+              - listitem [ref=f8e201]:
+                - generic [ref=f8e204]:
+                  - generic [ref=f8e205]: Role
+                  - generic [ref=f8e206]: Design + build
+              - listitem [ref=f8e207]:
+                - generic [ref=f8e210]:
+                  - generic [ref=f8e211]: Protocol
+                  - generic [ref=f8e212]: HTTP/2 · Brotli · edge cache
+          - generic [ref=f8e213]:
+            - generic [ref=f8e214]:
+              - paragraph [ref=f8e215]: "03"
+              - heading "Project Three" [level=3] [ref=f8e216]
+              - paragraph [ref=f8e217]: Studio portfolio · 2025 · placeholder
+            - button "Open file" [ref=f8e218]
+        - article [ref=f8e221]:
+          - generic [ref=f8e222]:
+            - button "Open Project Four" [ref=f8e223]:
+              - paragraph [ref=f8e231]: ScreenshotProject Four (placeholder)
+            - list [ref=f8e232]:
+              - listitem [ref=f8e233]:
+                - generic [ref=f8e236]:
+                  - generic [ref=f8e237]: Stack
+                  - generic [ref=f8e238]: Next.js · MDX · Tailwind
+              - listitem [ref=f8e239]:
+                - generic [ref=f8e242]:
+                  - generic [ref=f8e243]: Role
+                  - generic [ref=f8e244]: Design, build, DNS migration
+              - listitem [ref=f8e245]:
+                - generic [ref=f8e248]:
+                  - generic [ref=f8e249]: Protocol
+                  - generic [ref=f8e250]: DNSSEC · DMARC · 301 map
+          - generic [ref=f8e251]:
+            - generic [ref=f8e252]:
+              - paragraph [ref=f8e253]: "04"
+              - heading "Project Four" [level=3] [ref=f8e254]
+              - paragraph [ref=f8e255]: SaaS marketing site · 2025 · placeholder
+            - button "Open file" [ref=f8e256]
+    - region "Capabilities" [ref=f8e259]:
+      - heading "Capabilities" [level=2] [ref=f8e260]
+      - generic [ref=f8e261]:
+        - heading "Design" [level=3] [ref=f8e263]
+        - generic [ref=f8e265]:
+          - paragraph [ref=f8e266]: Art direction, interface and motion design, and design systems that hold up after launch.
+          - paragraph [ref=f8e267]: "> figma · type · motion · systems"
+      - generic [ref=f8e268]:
+        - heading "Front-end" [level=3] [ref=f8e270]
+        - generic [ref=f8e272]:
+          - paragraph [ref=f8e273]: Fast, accessible builds in React with scroll-driven motion that stays smooth on real devices.
+          - paragraph [ref=f8e274]: "> react · typescript · gsap · tailwind"
+      - generic [ref=f8e275]:
+        - heading "Network & Security" [level=3] [ref=f8e277]
+        - generic [ref=f8e279]:
+          - paragraph [ref=f8e280]: Hosting, DNS, TLS, headers and hardening, set up right the first time and documented for your team.
+          - paragraph [ref=f8e281]: "> dns · tls 1.3 · csp · waf · zero-trust"
+        - group "hardening check · illustrative" [ref=f8e283] [cursor=pointer]:
+          - generic [ref=f8e284]: "~ $ curl -sI https://yourname.dev | grep -iE \"strict|content-sec|x-frame\" strict-transport-security: max-age=63072000; includeSubDomains; preload content-security-policy: default-src 'self'; frame-ancestors 'none' x-frame-options: DENY ~ $ dig +short yourname.dev CAA 0 issue \"letsencrypt.org\" TLSv1.3 · X25519 · AES_256_GCM"
+          - generic [aria-hidden] [ref=f8e285]:
+            - generic: hardening check · illustrative
+          - generic [ref=f8e289]:
+            - generic [ref=f8e290]: "~"
+            - text: $
+    - region "Process" [ref=f8e293]:
+      - heading "Process" [level=2] [ref=f8e294]
+      - generic [ref=f8e295]:
+        - list [ref=f8e296]:
+          - listitem [ref=f8e298]:
+            - generic [ref=f8e300]: "01"
+            - generic [ref=f8e301]: Discover
+          - listitem [ref=f8e302]:
+            - generic [ref=f8e304]: "02"
+            - generic [ref=f8e305]: Map
+          - listitem [ref=f8e306]:
+            - generic [ref=f8e308]: "03"
+            - generic [ref=f8e309]: Design
+          - listitem [ref=f8e310]:
+            - generic [ref=f8e312]: "04"
+            - generic [ref=f8e313]: Build & Harden
+          - listitem [ref=f8e314]:
+            - generic [ref=f8e316]: "05"
+            - generic [ref=f8e317]: Launch & Monitor
+        - generic [ref=f8e318]:
+          - paragraph [ref=f8e319]: "01"
+          - heading "Discover" [level=3] [ref=f8e320]
+          - paragraph [ref=f8e321]: A call and a short questionnaire. Goals, audience, constraints, and what your current setup looks like under the hood.
+          - paragraph [ref=f8e322]: "> deliverable: brief + technical audit"
+    - region "Start a Handshake." [ref=f8e323]:
+      - generic [ref=f8e324]:
+        - generic [ref=f8e325]:
+          - heading "Start a Handshake." [level=2] [ref=f8e326]:
+            - generic [ref=f8e327]: Start a
+            - generic [ref=f8e328]: Handshake.
+          - generic [ref=f8e329]:
+            - link "hello@yourname.dev" [ref=f8e330] [cursor=pointer]:
+              - /url: mailto:hello@yourname.dev?subject=Handshake%3A%20new%20project
+            - generic [ref=f8e334]:
+              - paragraph [ref=f8e335]: One email. I reply within 24 hours.
+              - button "Copy address" [ref=f8e336]
+        - generic [ref=f8e341]:
+          - paragraph [ref=f8e342]: © 2026 Your Name
+          - list [ref=f8e343]:
+            - listitem [ref=f8e344]:
+              - link "GitHub" [ref=f8e345] [cursor=pointer]:
+                - /url: https://github.com/
+            - listitem [ref=f8e346]:
+              - link "LinkedIn" [ref=f8e347] [cursor=pointer]:
+                - /url: https://www.linkedin.com/
+            - listitem [ref=f8e348]:
+              - link "Read.cv" [ref=f8e349] [cursor=pointer]:
+                - /url: https://read.cv/
+          - paragraph [ref=f8e350]: Served over TLS 1.3 · 0 trackers

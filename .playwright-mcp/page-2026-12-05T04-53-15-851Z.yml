@@ -1,0 +1,254 @@
+- generic [ref=e2]:
+  - link "Skip to content" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e4]:
+    - link "Your Name, back to top" [ref=e5] [cursor=pointer]:
+      - /url: "#top"
+      - text: Your Name — Studio
+    - navigation "Glossary" [ref=e6]:
+      - link "Latency" [ref=e7] [cursor=pointer]:
+        - /url: "#work"
+      - link "Protocol" [ref=e8] [cursor=pointer]:
+        - /url: "#process"
+      - link "Handshake" [ref=e9] [cursor=pointer]:
+        - /url: mailto:hello@yourname.dev?subject=Handshake%3A%20new%20project
+  - main [ref=e10]:
+    - region "Intro" [ref=e11]:
+      - paragraph [ref=e13]: Available for new projects · 2027
+      - heading "Your Name. Web designer who speaks network." [level=1] [ref=e15]:
+        - generic [ref=e16]: Your
+        - generic [ref=e18]:
+          - generic [ref=e19]: Name.
+          - generic [ref=e21]:
+            - generic [ref=e22]:
+              - text: "N"
+              - generic: "N"
+              - generic: "N"
+            - generic [ref=e23]:
+              - text: a
+              - generic: a
+              - generic: a
+            - generic [ref=e24]:
+              - text: m
+              - generic: m
+              - generic: m
+            - generic [ref=e25]:
+              - text: e
+              - generic: e
+              - generic: e
+            - generic [ref=e26]:
+              - text: .
+              - generic: .
+              - generic: .
+        - generic [ref=e27]: Web designer who speaks network.
+      - generic [ref=e28]:
+        - paragraph [ref=e29]: Web designer who speaks network.
+        - paragraph [ref=e30]: Design / Front-end / Network & Security
+        - link "HANDSHAKE n. The first message that opens a connection. Send it. hello@yourname.dev" [ref=e32] [cursor=pointer]:
+          - /url: mailto:hello@yourname.dev?subject=Handshake%3A%20new%20project
+          - generic "HANDSHAKE" [ref=e34]: U1XH%MYP&
+          - generic [ref=e35]: n. The first message that opens a connection. Send it.
+          - generic [ref=e36]: hello@yourname.dev
+    - region "Manifesto" [ref=e41]:
+      - generic [ref=e42]:
+        - paragraph [ref=e43]:
+          - generic [ref=e44]: Most
+          - generic [ref=e45]: sites
+          - generic [ref=e46]: look
+          - generic [ref=e47]: good.
+          - generic [ref=e48]: Few
+          - generic [ref=e49]: are
+          - generic [ref=e50]: built
+          - generic [ref=e51]: like
+          - generic [ref=e52]: infrastructure.
+          - generic [ref=e53]: I
+          - generic [ref=e54]: design
+          - generic [ref=e55]: pages
+          - generic [ref=e56]: that
+          - generic [ref=e57]: feel
+          - generic [ref=e58]: cinematic,
+          - generic [ref=e59]: and
+          - generic [ref=e60]: ship
+          - generic [ref=e61]: them
+          - generic [ref=e62]: hardened,
+          - generic [ref=e63]: fast,
+          - generic [ref=e64]: and
+          - generic [ref=e65]: quiet
+          - generic [ref=e66]: "on"
+          - generic [ref=e67]: the
+          - generic [ref=e68]: wire.
+        - link "PAYLOAD n. What actually arrives. No trackers, no bloat, nothing you did not ask for. Capabilities" [ref=e70] [cursor=pointer]:
+          - /url: "#capabilities"
+          - generic [ref=e71]: PAYLOAD
+          - generic [ref=e72]: n. What actually arrives. No trackers, no bloat, nothing you did not ask for.
+          - generic [ref=e73]: Capabilities
+    - region "The Work" [ref=e78]:
+      - generic [ref=e79]:
+        - paragraph [ref=e80]: Selected work · 4 files · placeholder content
+        - heading "The Work" [level=2] [ref=e81]
+    - region "Selected work" [ref=e82]:
+      - paragraph [ref=e84]: Latency < 100 ms · 4 files · placeholder content
+      - generic [ref=e85]:
+        - article [ref=e86]:
+          - generic [ref=e87]:
+            - button "Open Project One" [ref=e88]:
+              - paragraph [ref=e96]: ScreenshotProject One (placeholder)
+            - list [ref=e97]:
+              - listitem [ref=e98]:
+                - generic [ref=e99]:
+                  - generic [ref=e100]: Stack
+                  - generic [ref=e101]: React · TypeScript · GSAP · Tailwind
+              - listitem [ref=e102]:
+                - generic [ref=e103]:
+                  - generic [ref=e104]: Role
+                  - generic [ref=e105]: Art direction, design, front-end build
+              - listitem [ref=e106]:
+                - generic [ref=e107]:
+                  - generic [ref=e108]: Protocol
+                  - generic [ref=e109]: HTTP/3 · TLS 1.3 · A+ headers
+          - generic [ref=e110]:
+            - generic [ref=e111]:
+              - heading "Project One" [level=3] [ref=e112]
+              - paragraph [ref=e113]: Fintech landing page · 2026 · placeholder
+            - button "Open file" [ref=e114]
+        - article [ref=e117]:
+          - generic [ref=e118]:
+            - button "Open Project Two" [ref=e119]:
+              - paragraph [ref=e127]: ScreenshotProject Two (placeholder)
+            - list [ref=e128]:
+              - listitem [ref=e129]:
+                - generic [ref=e130]:
+                  - generic [ref=e131]: Stack
+                  - generic [ref=e132]: React · Vite · Recharts · shadcn/ui
+              - listitem [ref=e133]:
+                - generic [ref=e134]:
+                  - generic [ref=e135]: Role
+                  - generic [ref=e136]: Product design, design system
+              - listitem [ref=e137]:
+                - generic [ref=e138]:
+                  - generic [ref=e139]: Protocol
+                  - generic [ref=e140]: WebSocket · mTLS · SSO
+          - generic [ref=e141]:
+            - generic [ref=e142]:
+              - heading "Project Two" [level=3] [ref=e143]
+              - paragraph [ref=e144]: Security tool dashboard · 2026 · placeholder
+            - button "Open file" [ref=e145]
+        - article [ref=e148]:
+          - generic [ref=e149]:
+            - button "Open Project Three" [ref=e150]:
+              - paragraph [ref=e158]: ScreenshotProject Three (placeholder)
+            - list [ref=e159]:
+              - listitem [ref=e160]:
+                - generic [ref=e161]:
+                  - generic [ref=e162]: Stack
+                  - generic [ref=e163]: Astro · GSAP · Lenis
+              - listitem [ref=e164]:
+                - generic [ref=e165]:
+                  - generic [ref=e166]: Role
+                  - generic [ref=e167]: Design + build
+              - listitem [ref=e168]:
+                - generic [ref=e169]:
+                  - generic [ref=e170]: Protocol
+                  - generic [ref=e171]: HTTP/2 · Brotli · edge cache
+          - generic [ref=e172]:
+            - generic [ref=e173]:
+              - heading "Project Three" [level=3] [ref=e174]
+              - paragraph [ref=e175]: Studio portfolio · 2025 · placeholder
+            - button "Open file" [ref=e176]
+        - article [ref=e179]:
+          - generic [ref=e180]:
+            - button "Open Project Four" [ref=e181]:
+              - paragraph [ref=e189]: ScreenshotProject Four (placeholder)
+            - list [ref=e190]:
+              - listitem [ref=e191]:
+                - generic [ref=e192]:
+                  - generic [ref=e193]: Stack
+                  - generic [ref=e194]: Next.js · MDX · Tailwind
+              - listitem [ref=e195]:
+                - generic [ref=e196]:
+                  - generic [ref=e197]: Role
+                  - generic [ref=e198]: Design, build, DNS migration
+              - listitem [ref=e199]:
+                - generic [ref=e200]:
+                  - generic [ref=e201]: Protocol
+                  - generic [ref=e202]: DNSSEC · DMARC · 301 map
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - heading "Project Four" [level=3] [ref=e205]
+              - paragraph [ref=e206]: SaaS marketing site · 2025 · placeholder
+            - button "Open file" [ref=e207]
+    - region "Capabilities" [ref=e210]:
+      - heading "Capabilities" [level=2] [ref=e211]
+      - generic [ref=e212]:
+        - heading "Design" [level=3] [ref=e214]
+        - generic [ref=e216]:
+          - paragraph [ref=e217]: Art direction, interface and motion design, and design systems that hold up after launch.
+          - paragraph [ref=e218]: "> figma · type · motion · systems"
+      - generic [ref=e219]:
+        - heading "Front-end" [level=3] [ref=e221]
+        - generic [ref=e223]:
+          - paragraph [ref=e224]: Fast, accessible builds in React with scroll-driven motion that stays smooth on real devices.
+          - paragraph [ref=e225]: "> react · typescript · gsap · tailwind"
+      - generic [ref=e226]:
+        - heading "Network & Security" [level=3] [ref=e228]
+        - generic [ref=e230]:
+          - paragraph [ref=e231]: Hosting, DNS, TLS, headers and hardening, set up right the first time and documented for your team.
+          - paragraph [ref=e232]: "> dns · tls 1.3 · csp · waf · zero-trust"
+    - region "Process" [ref=e235]:
+      - heading "Process" [level=2] [ref=e236]
+      - list [ref=e237]:
+        - listitem [ref=e238]:
+          - generic [ref=e239]: "01"
+          - generic [ref=e240]:
+            - heading "Discover" [level=3] [ref=e241]
+            - paragraph [ref=e242]: A call and a short questionnaire. Goals, audience, constraints, and what your current setup looks like under the hood.
+            - paragraph [ref=e243]: "> deliverable: brief + technical audit"
+        - listitem [ref=e244]:
+          - generic [ref=e245]: "02"
+          - generic [ref=e246]:
+            - heading "Map" [level=3] [ref=e247]
+            - paragraph [ref=e248]: "Site structure, content plan, and the infrastructure map: domains, hosting, email, and who has access to what."
+            - paragraph [ref=e249]: "> deliverable: sitemap + infra diagram"
+        - listitem [ref=e250]:
+          - generic [ref=e251]: "03"
+          - generic [ref=e252]:
+            - heading "Design" [level=3] [ref=e253]
+            - paragraph [ref=e254]: Art direction and full-fidelity design for every breakpoint, with motion prototyped early so the cinematic parts are part of the plan, not an afterthought.
+            - paragraph [ref=e255]: "> deliverable: approved figma + motion spec"
+        - listitem [ref=e256]:
+          - generic [ref=e257]: "04"
+          - generic [ref=e258]:
+            - heading "Build & Harden" [level=3] [ref=e259]
+            - paragraph [ref=e260]: "The build, tested on real devices, then locked down: TLS, security headers, CSP, backups, and least-privilege access."
+            - paragraph [ref=e261]: "> deliverable: production site + hardening report"
+        - listitem [ref=e262]:
+          - generic [ref=e263]: "05"
+          - generic [ref=e264]:
+            - heading "Launch & Monitor" [level=3] [ref=e265]
+            - paragraph [ref=e266]: A planned cutover with zero downtime, then uptime and certificate monitoring so problems are caught before you notice.
+            - paragraph [ref=e267]: "> deliverable: launch + monitoring handoff"
+    - region "Start a Handshake." [ref=e268]:
+      - generic [ref=e269]:
+        - generic [ref=e270]:
+          - heading "Start a Handshake." [level=2] [ref=e271]:
+            - generic [ref=e272]: Start a
+            - generic [ref=e273]: Handshake.
+          - generic [ref=e274]:
+            - link "hello@yourname.dev" [ref=e275] [cursor=pointer]:
+              - /url: mailto:hello@yourname.dev?subject=Handshake%3A%20new%20project
+            - generic [ref=e279]:
+              - paragraph [ref=e280]: One email. I reply within 24 hours.
+              - button "Copy address" [ref=e281]
+        - generic [ref=e286]:
+          - paragraph [ref=e287]: © 2026 Your Name
+          - list [ref=e288]:
+            - listitem [ref=e289]:
+              - link "GitHub" [ref=e290] [cursor=pointer]:
+                - /url: https://github.com/
+            - listitem [ref=e291]:
+              - link "LinkedIn" [ref=e292] [cursor=pointer]:
+                - /url: https://www.linkedin.com/
+            - listitem [ref=e293]:
+              - link "Dribbble" [ref=e294] [cursor=pointer]:
+                - /url: https://dribbble.com/
+          - paragraph [ref=e295]: Served over TLS 1.3 · 0 trackers

@@ -110,6 +110,7 @@ export const projects: Project[] = [
     infra: 'Render',
     highlight: 'ESP32 sensors · 3-branch network with ACLs and VPN',
     source: 'https://github.com/TigranAgekyan/SleepObserver-Final',
+    live: 'https://sleepo.tigranagekyan.com',
     image: { src: sleepObserverShot, alt: 'SleepObserver home page with a 3D smartwatch', frame: 'browser' },
     // TODO: live at sleepobserver.tigranagekyan.com once it's deployed.
   },

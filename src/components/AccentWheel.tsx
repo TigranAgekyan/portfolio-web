@@ -119,7 +119,7 @@ export function AccentWheel() {
             {/* Edgeless shade so the names read over the dimmed page: no frame, it just fades out. */}
             <div
               aria-hidden
-              className="pointer-events-none absolute -inset-y-[12%] -right-[45%] left-0 -z-10 bg-[radial-gradient(ellipse_70%_60%_at_0%_50%,var(--ink)_45%,transparent_100%)]"
+              className="pointer-events-none absolute -inset-y-[60%] -right-[45%] left-0 -z-10 bg-[radial-gradient(ellipse_70%_40%_at_0%_50%,var(--ink)_45%,transparent_100%)]"
             />
             <div className="relative min-h-0 flex-1">
               {/* Centre rule: the tuned line. */}
